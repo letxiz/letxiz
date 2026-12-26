@@ -37,6 +37,11 @@ Hoje atuo em **sistemas web institucionais**, com foco em **front-end**, usando 
 ## Contribuições
 
 <p align="center">
+  <img height="160" src="https://github-readme-stats-one.vercel.app/api?username=letxiz&show_icons=true&theme=tokyonight&locale=pt-br" alt="Estatísticas do GitHub: estrelas, commits, pull requests, issues e contribuições" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=letxiz&theme=tokyonight&locale=pt-br" alt="Total de contribuições e sequência de dias contribuindo" />
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/letxiz/letxiz/output/github-contribution-grid-snake-dark.svg" />
     <img src="https://raw.githubusercontent.com/letxiz/letxiz/output/github-contribution-grid-snake.svg" width="100%" alt="Animação de uma cobrinha percorrendo o gráfico de contribuições" />
